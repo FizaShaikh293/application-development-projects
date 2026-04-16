@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tech Quiz</string>
+    <string name="more_topics">More topics coming soon!</string>
+
+    <!-- ══════════════════════════════════════════════
+         MAD QUIZ — activity_mad.xml
+         ══════════════════════════════════════════════ -->
+
+    <!-- Q1 is hardcoded in activity_mad.xml: "Which of the following is not an android nickname?" -->
+    <!-- Options: Cupcake | Snickers* | Lollipop | Jelly bean -->
+
+    <!-- Q2 -->
+    <string name="phy_q2">Which of the following is not a method of the Activity lifeCycle</string>
+    <string name="phy_q2_o1">onAttach()</string>
+    <string name="phy_q2_o2">onStop()</string>
+    <string name="phy_q2_o3">onDestroy()</string>
+    <string name="phy_q2_o4">onCreate()</string>
+
+    <!-- Q3 — Checkbox (multi-select) -->
+    <string name="phy_q3">The orientation attribute in Linear Layout can be</string>
+    <string name="phy_q3_o1">Horizontal</string>
+    <string name="phy_q3_o2">Vertical</string>
+    <string name="phy_q3_o3">Diagonal</string>
+    <string name="phy_q3_o4">None of the above</string>
+
+    <!-- Q4 — EditText: image shows Firebase logo. Correct answer = "firebase" -->
+    <string name="phy_q4">What does this logo represent?</string>
+
+    <!-- Q5 -->
+    <string name="phy_q5">Android is based on which kernel</string>
+    <string name="phy_q5_o1">Windows</string>
+    <string name="phy_q5_o2">Linux</string>
+    <string name="phy_q5_o3">MAC</string>
+    <string name="phy_q5_o4">Redhat</string>
+
+    <!-- Q6 — EditText. Correct answer = "android debug bridge" -->
+    <string name="phy_q6">What does ADB stand for?</string>
+
+    <!-- Q7 -->
+    <string name="phy_q7">Which of the following is not a reserved keyword in Swift</string>
+    <string name="phy_q7_o1">dynamicType</string>
+    <string name="phy_q7_o2">fallthrough</string>
+    <string name="phy_q7_o3">Function</string>
+    <string name="phy_q7_o4">internal</string>
+
+    <!-- Q8 — EditText. Correct answer = "2008" -->
+    <string name="phy_q8">Android was initially released in which year?</string>
+
+    <!-- Q9 -->
+    <string name="phy_q9">TimePicker has two modes : Clock and</string>
+    <string name="phy_q9_o1">alarm</string>
+    <string name="phy_q9_o2">24 hour</string>
+    <string name="phy_q9_o3">spinner</string>
+    <string name="phy_q9_o4">12 hour</string>
+
+    <!-- Q10 -->
+    <string name="phy_q10">___ are useful for displaying additional options that are not directly visible on the screen</string>
+    <string name="phy_q10_o1">lists</string>
+    <string name="phy_q10_o2">buttons</string>
+    <string name="phy_q10_o3">checkboxes</string>
+    <string name="phy_q10_o4">menus</string>
+
+    <!-- ══════════════════════════════════════════════
+         ML QUIZ — activity_ml.xml
+         ══════════════════════════════════════════════ -->
+
+    <!-- Q1 -->
+    <string name="ml_q1">Data can be quantitative or</string>
+    <string name="ml_q1_o1">strings</string>
+    <string name="ml_q1_o2">quantitative</string>
+    <string name="ml_q1_o3">booleans</string>
+    <string name="ml_q1_o4">functions</string>
+
+    <!-- Q2 -->
+    <string name="ml_q2">Which of these is not a type of kernel function in SVM</string>
+    <string name="ml_q2_o1">regression</string>
+    <string name="ml_q2_o2">sigmoid</string>
+    <string name="ml_q2_o3">linear</string>
+    <string name="ml_q2_o4">rbf</string>
+
+    <!-- Q3 — Checkbox (multi-select) -->
+    <string name="ml_q3">Types of machine learning</string>
+    <string name="ml_q3_o1">Supervised learning</string>
+    <string name="ml_q3_o2">Unsupervised learning</string>
+    <string name="ml_q3_o3">Classification learning</string>
+    <string name="ml_q3_o4">None of the above</string>
+
+    <!-- Q4 — EditText: image shows a decision tree diagram. Correct = "decision tree" -->
+    <string name="ml_q4">What is the above algorithm called</string>
+
+    <!-- Q5 -->
+    <string name="ml_q5">Which of the following is a supervised learning algorithm</string>
+    <string name="ml_q5_o1">Linear Regression</string>
+    <string name="ml_q5_o2">K-Means Clustering</string>
+    <string name="ml_q5_o3">PCA</string>
+    <string name="ml_q5_o4">Apriori</string>
+
+    <!-- Q6 — EditText. Correct = "convolutional neural network" -->
+    <string name="ml_q6">What does CNN stand for in deep learning?</string>
+
+    <!-- Q7 -->
+    <string name="ml_q7">Which technique helps prevent overfitting?</string>
+    <string name="ml_q7_o1">Increasing model complexity</string>
+    <string name="ml_q7_o2">Regularization</string>
+    <string name="ml_q7_o3">Adding more features</string>
+    <string name="ml_q7_o4">Reducing training data</string>
+
+    <!-- Q8 — EditText. Correct = "natural language processing" -->
+    <string name="ml_q8">What does NLP stand for?</string>
+
+    <!-- Q9 -->
+    <string name="ml_q9">Which algorithm is used for clustering?</string>
+    <string name="ml_q9_o1">K-Means</string>
+    <string name="ml_q9_o2">Naive Bayes</string>
+    <string name="ml_q9_o3">SVM</string>
+    <string name="ml_q9_o4">Decision Tree</string>
+
+    <!-- Q10 -->
+    <string name="ml_q10">What is the key element in Reinforcement Learning?</string>
+    <string name="ml_q10_o1">Dataset</string>
+    <string name="ml_q10_o2">Label</string>
+    <string name="ml_q10_o3">Reward</string>
+    <string name="ml_q10_o4">Epoch</string>
+
+    <!-- ══════════════════════════════════════════════
+         EJ QUIZ — activity_ej.xml
+         ══════════════════════════════════════════════ -->
+
+    <!-- Q1 -->
+    <string name="ej_q1">Which component handles HTTP requests in Enterprise Jakarta?</string>
+    <string name="ej_q1_o1">Servlet</string>
+    <string name="ej_q1_o2">Fragment</string>
+    <string name="ej_q1_o3">Activity</string>
+    <string name="ej_q1_o4">Provider</string>
+
+    <!-- Q2 -->
+    <string name="ej_q2">Which annotation is used to define a RESTful web service in Jakarta EE?</string>
+    <string name="ej_q2_o1">@Controller</string>
+    <string name="ej_q2_o2">@Path</string>
+    <string name="ej_q2_o3">@Service</string>
+    <string name="ej_q2_o4">@Endpoint</string>
+
+    <!-- Q3 — Checkbox -->
+    <string name="ej_q3">Which of the following are Jakarta EE specifications?</string>
+    <string name="ej_q3_o1">Jakarta Servlet</string>
+    <string name="ej_q3_o2">Jakarta Persistence (JPA)</string>
+    <string name="ej_q3_o3">Android SDK</string>
+    <string name="ej_q3_o4">None of the above</string>
+
+    <!-- Q4 — EditText. Correct = "servlet" -->
+    <string name="ej_q4">What is the server-side component that processes HTTP requests in Jakarta EE?</string>
+
+    <!-- Q5 -->
+    <string name="ej_q5">Which layer in MVC handles the business logic?</string>
+    <string name="ej_q5_o1">View</string>
+    <string name="ej_q5_o2">Controller</string>
+    <string name="ej_q5_o3">Model</string>
+    <string name="ej_q5_o4">Repository</string>
+
+    <!-- Q6 — EditText. Correct = "java persistence api" -->
+    <string name="ej_q6">What does JPA stand for?</string>
+
+    <!-- Q7 -->
+    <string name="ej_q7">Which annotation maps a Java class to a database table in JPA?</string>
+    <string name="ej_q7_o1">@Entity</string>
+    <string name="ej_q7_o2">@Table</string>
+    <string name="ej_q7_o3">@Column</string>
+    <string name="ej_q7_o4">@Id</string>
+
+    <!-- Q8 — EditText. Correct = "java database connectivity" -->
+    <string name="ej_q8">What does JDBC stand for?</string>
+
+    <!-- Q9 -->
+    <string name="ej_q9">Which HTTP method is used to update a resource in REST?</string>
+    <string name="ej_q9_o1">GET</string>
+    <string name="ej_q9_o2">PUT</string>
+    <string name="ej_q9_o3">POST</string>
+    <string name="ej_q9_o4">DELETE</string>
+
+    <!-- Q10 -->
+    <string name="ej_q10">Which Jakarta EE component provides dependency injection?</string>
+    <string name="ej_q10_o1">JSP</string>
+    <string name="ej_q10_o2">JNDI</string>
+    <string name="ej_q10_o3">JMS</string>
+    <string name="ej_q10_o4">CDI</string>
+
+</resources>
