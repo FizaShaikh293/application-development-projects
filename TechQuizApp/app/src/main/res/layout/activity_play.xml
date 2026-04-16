@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PlayActivity"
+    android:scrollbars="none"
+    android:background="@android:color/white">
+
+    <android.support.constraint.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <!-- MAD Card -->
+            <android.support.v7.widget.CardView
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                android:layout_gravity="center"
+                android:id="@+id/phy_card"
+                android:layout_width="360dp"
+                android:layout_height="200dp"
+                card_view:cardBackgroundColor="#007bd6"
+                card_view:cardCornerRadius="@dimen/card_corner_2"
+                card_view:cardElevation="@dimen/card_elevation"
+                card_view:contentPadding="@dimen/card_content_padding"
+                android:layout_marginTop="10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_100_width"
+                        android:layout_height="@dimen/icon_100_height"
+                        android:layout_gravity="center"
+                        android:src="@drawable/tech_quiz"
+                        android:contentDescription="MAD icon"/>
+
+                    <TextView
+                        android:id="@+id/physics"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10"
+                        android:gravity="center"
+                        android:text="Mobile application development"
+                        android:textColor="@android:color/white"
+                        android:textSize="20dp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </android.support.v7.widget.CardView>
+
+            <!-- ML Card -->
+            <android.support.v7.widget.CardView
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/chem_card"
+                android:layout_gravity="center"
+                android:layout_width="360dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="10dp"
+                card_view:cardBackgroundColor="#47b2e4"
+                card_view:cardCornerRadius="@dimen/card_corner_2"
+                card_view:cardElevation="@dimen/card_elevation"
+                card_view:contentPadding="@dimen/card_content_padding">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_100_width"
+                        android:layout_height="@dimen/icon_100_height"
+                        android:layout_gravity="center"
+                        android:src="@drawable/tech_quiz"
+                        android:contentDescription="ML icon"/>
+
+                    <TextView
+                        android:id="@+id/chemistry"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10"
+                        android:gravity="center"
+                        android:text="Machine learning"
+                        android:textColor="@android:color/white"
+                        android:textSize="30dp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </android.support.v7.widget.CardView>
+
+            <!-- EJ Card -->
+            <android.support.v7.widget.CardView
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/bio_card"
+                android:layout_width="360dp"
+                android:layout_height="@dimen/box_height"
+                android:layout_marginTop="10dp"
+                card_view:cardBackgroundColor="#007bd6"
+                card_view:cardCornerRadius="@dimen/card_corner_2"
+                card_view:cardElevation="@dimen/card_elevation"
+                card_view:contentPadding="@dimen/card_content_padding"
+                android:layout_gravity="center">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_100_width"
+                        android:layout_height="@dimen/icon_100_height"
+                        android:layout_gravity="center"
+                        android:src="@drawable/tech_quiz"
+                        android:contentDescription="EJ icon"/>
+
+                    <TextView
+                        android:id="@+id/biology"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_10"
+                        android:gravity="center"
+                        android:text="Enterprise Jakarta"
+                        android:textColor="@android:color/white"
+                        android:textSize="30dp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </android.support.v7.widget.CardView>
+
+            <!-- More Card -->
+            <android.support.v7.widget.CardView
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/more_card"
+                android:layout_width="360dp"
+                android:layout_height="@dimen/box_height"
+                android:layout_marginTop="10dp"
+                card_view:cardBackgroundColor="#47b2e4"
+                card_view:cardCornerRadius="@dimen/card_corner_2"
+                card_view:cardElevation="@dimen/card_elevation"
+                card_view:contentPadding="@dimen/card_content_padding"
+                android:layout_gravity="center">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/extra"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/_30"
+                        android:gravity="center"
+                        android:text="@string/more_topics"
+                        android:textColor="@android:color/white"
+                        android:textSize="30dp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+            </android.support.v7.widget.CardView>
+
+        </LinearLayout>
+    </android.support.constraint.ConstraintLayout>
+</ScrollView>

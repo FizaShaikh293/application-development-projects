@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App icon dimensions -->
+    <dimen name="icon_width">200dp</dimen>
+    <dimen name="icon_height">200dp</dimen>
+
+    <!-- Main screen button dimensions -->
+    <dimen name="btn_width">250dp</dimen>
+    <dimen name="btn_height">60dp</dimen>
+
+    <!-- Play screen category card dimensions -->
+    <dimen name="box_height">200dp</dimen>
+
+    <!-- Quiz card dimensions -->
+    <dimen name="card_height">wrap_content</dimen>
+    <dimen name="card_margin">10dp</dimen>
+    <dimen name="card_spacing">10dp</dimen>
+    <dimen name="card_corner_2">10dp</dimen>
+    <dimen name="card_elevation">8dp</dimen>
+    <dimen name="card_content_padding">16dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_size_1">20dp</dimen>
+    <dimen name="text_size_2">16dp</dimen>
+
+    <!-- Image dimensions inside quiz cards -->
+    <dimen name="icon_100_width">100dp</dimen>
+    <dimen name="icon_100_height">100dp</dimen>
+    <dimen name="image_width_1">120dp</dimen>
+    <dimen name="image_height">120dp</dimen>
+
+    <!-- Margin helpers -->
+    <dimen name="margin_1">8dp</dimen>
+    <dimen name="margin_2">4dp</dimen>
+    <dimen name="margin_3">6dp</dimen>
+    <dimen name="margin_4">80dp</dimen>
+    <dimen name="margin_5">140dp</dimen>
+
+    <!-- FAB margin -->
+    <dimen name="fab_margin">16dp</dimen>
+
+    <!-- Misc -->
+    <dimen name="_10">10dp</dimen>
+    <dimen name="_14">14dp</dimen>
+    <dimen name="_30">30dp</dimen>
+    <dimen name="_230">230dp</dimen>
+</resources>

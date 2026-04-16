@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbars="none">
+
+    <android.support.constraint.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        tools:context=".MainActivity"
+        android:background="@android:color/white">
+
+        <ImageView
+            android:id="@+id/app_icon"
+            android:layout_marginTop="70dp"
+            android:layout_width="@dimen/icon_width"
+            android:layout_height="@dimen/icon_height"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/cardview1"
+            android:src="@drawable/tech_quiz" />
+
+        <android.support.v7.widget.CardView
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            app:layout_constraintLeft_toLeftOf="parent"
+            android:layout_marginTop="200dp"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/app_icon"
+            card_view:layout_constraintBottom_toTopOf="@id/cardview2"
+            card_view:cardBackgroundColor="#007bd6"
+            card_view:cardCornerRadius="5dp"
+            android:id="@+id/cardview1"
+            android:layout_width="@dimen/btn_width"
+            android:layout_height="@dimen/btn_height">
+
+            <TextView
+                android:layout_gravity="center"
+                android:id="@+id/login"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:text="Login"
+                android:textSize="30dp"/>
+        </android.support.v7.widget.CardView>
+
+        <android.support.v7.widget.CardView
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            app:layout_constraintLeft_toLeftOf="parent"
+            app:layout_constraintRight_toRightOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cardview1"
+            card_view:cardBackgroundColor="#007bd6"
+            card_view:cardCornerRadius="5dp"
+            android:layout_marginTop="14dp"
+            android:id="@+id/cardview2"
+            android:layout_width="@dimen/btn_width"
+            android:layout_height="@dimen/btn_height">
+
+            <TextView
+                android:layout_gravity="center"
+                android:id="@+id/register"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:text="Register"
+                android:textSize="30dp"/>
+        </android.support.v7.widget.CardView>
+
+    </android.support.constraint.ConstraintLayout>
+</ScrollView>
